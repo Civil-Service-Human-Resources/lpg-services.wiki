@@ -71,5 +71,5 @@
    * If the reviewer suggests any changes, then incorporate the  
      suggestions as appropriate.
 
-   * Otherwise, the reviewer should approve the pull request and merge  
-     it into `master`.
+   * Otherwise, the reviewer should approve the pull request and  
+     merge it into `master`.
