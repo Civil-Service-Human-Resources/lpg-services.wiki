@@ -68,7 +68,7 @@
      be more about ensuring the code works as intended and minimises  
      the introduction of technical debt.
 
-   * If the reviewer suggests any changes, then incorporate the
+   * If the reviewer suggests any changes, then incorporate the  
      suggestions as appropriate.
 
    * Otherwise, the reviewer should approve the pull request and merge  
